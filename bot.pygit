@@ -1,0 +1,1 @@
+print('🤖 Advance Crypto Airbit Robot running successfully' > ~/.termux/boot/start_bot.sh && chmod +x ~/.termux/boot/start_bot.sh && bash ~/.termux/boot/start_bot.sh) add .
